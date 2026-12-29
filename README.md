@@ -156,6 +156,7 @@ If a check fails, fix the cause and run it again. Don't weaken the check or chan
 
 Give an assistant the goal, acceptance criteria, constraints, relevant files and a verification command. Distinguish facts from assumptions. Keep stable conventions in repository instructions and project-specific decisions in `docs/decisions/`.
 
+- **Provide design context.** For UI work, point to the project's current tokens, components, brand assets and approved examples instead of copying their values into prompts. Record consequential design choices and the reasons alternatives were rejected alongside the project; link to those decisions when asking an agent to explore or implement a design. Share only assets and examples the project is allowed to use.
 - **Keep communication concise.** Lead with the outcome or the specific action or decision needed from the user, with only enough context to act. Avoid walls of text and repeated summaries without omitting material risks or uncertainty. Keep investigation and verification thorough.
 - **Give periodic updates.** During long-running tasks, provide a brief update roughly every five minutes: what changed, what comes next and any blocker. Make clear whether user input is needed, and surface blockers requiring a decision promptly rather than waiting for the next update.
 - **Encode recurring feedback.** When the same review comment comes up twice, prefer a type, lint rule or test over another line of instructions.
